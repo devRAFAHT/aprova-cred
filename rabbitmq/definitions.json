@@ -1,0 +1,55 @@
+{
+  "rabbit_version": "3.9.0",
+  "users": [
+    {
+      "name": "guest",
+      "password_hash": "...",
+      "hashing_algorithm": "...",
+      "tags": "administrator"
+    }
+  ],
+  "vhosts": [
+    {
+      "name": "/"
+    }
+  ],
+  "permissions": [
+    {
+      "user": "guest",
+      "vhost": "/",
+      "configure": ".*",
+      "write": ".*",
+      "read": ".*"
+    }
+  ],
+  "exchanges": [
+    {
+      "name": "emissao-cartao.direct",
+      "vhost": "/",
+      "type": "direct",
+      "durable": true,
+      "auto_delete": false,
+      "internal": false,
+      "arguments": {}
+    }
+  ],
+  "queues": [
+    {
+      "name": "emissao-cartoes",
+      "vhost": "/",
+      "durable": true,
+      "auto_delete": false,
+      "arguments": {}
+    }
+  ],
+  "bindings": [
+    {
+      "source": "emissao-cartao.direct",
+      "vhost": "/",
+      "destination": "emissao-cartoes",
+      "destination_type": "queue",
+      "routing_key": "solicitacao-emissao",
+      "arguments": {}
+    }
+  ]
+}

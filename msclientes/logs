@@ -1,0 +1,67 @@
+2025-01-06T14:52:07.902-03:00  INFO 3536 --- [msclientes] [restartedMain] c.g.d.msclientes.MsclientesApplication   : Starting MsclientesApplication using Java 21.0.2 with PID 3536 (C:\Users\Micro\cursos\Microsserviços\msclientes\target\classes started by Micro in C:\Users\Micro\cursos\Microsserviços\msclientes)
+2025-01-06T14:52:07.903-03:00  INFO 3536 --- [msclientes] [restartedMain] c.g.d.msclientes.MsclientesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-01-06T14:52:08.353-03:00  INFO 3536 --- [msclientes] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-01-06T14:52:08.369-03:00  INFO 3536 --- [msclientes] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
+2025-01-06T14:52:08.680-03:00  INFO 3536 --- [msclientes] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=28ef42e0-f6b4-3174-bdf3-dc681cfad045
+2025-01-06T14:52:08.827-03:00  INFO 3536 --- [msclientes] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2025-01-06T14:52:08.828-03:00  INFO 3536 --- [msclientes] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-01-06T14:52:08.830-03:00  INFO 3536 --- [msclientes] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-01-06T14:52:08.916-03:00  INFO 3536 --- [msclientes] [restartedMain] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
+2025-01-06T14:52:08.916-03:00  INFO 3536 --- [msclientes] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1010 ms
+2025-01-06T14:52:08.971-03:00  INFO 3536 --- [msclientes] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2025-01-06T14:52:08.974-03:00  INFO 3536 --- [msclientes] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection conn60: url=jdbc:h2:mem:c6df101f-8411-4951-a2e2-006cfdd80015 user=SA
+2025-01-06T14:52:08.975-03:00  INFO 3536 --- [msclientes] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2025-01-06T14:52:08.983-03:00  INFO 3536 --- [msclientes] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-01-06T14:52:08.989-03:00  INFO 3536 --- [msclientes] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-01-06T14:52:09.007-03:00  INFO 3536 --- [msclientes] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-01-06T14:52:09.009-03:00  INFO 3536 --- [msclientes] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-6)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-01-06T14:52:09.127-03:00  INFO 3536 --- [msclientes] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-01-06T14:52:09.131-03:00  INFO 3536 --- [msclientes] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-01-06T14:52:09.279-03:00  WARN 3536 --- [msclientes] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-01-06T14:52:09.470-03:00  INFO 3536 --- [msclientes] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:c6df101f-8411-4951-a2e2-006cfdd80015'
+2025-01-06T14:52:09.496-03:00  WARN 3536 --- [msclientes] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-01-06T14:52:09.553-03:00  INFO 3536 --- [msclientes] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-01-06T14:52:09.578-03:00  WARN 3536 --- [msclientes] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-01-06T14:52:09.609-03:00  INFO 3536 --- [msclientes] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 51966 (http) with context path '/'
+2025-01-06T14:52:09.609-03:00  INFO 3536 --- [msclientes] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 51966
+2025-01-06T14:52:09.611-03:00  INFO 3536 --- [msclientes] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-01-06T14:52:09.614-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-01-06T14:52:09.615-03:00  INFO 3536 --- [msclientes] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-01-06T14:52:09.615-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-01-06T14:52:09.616-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-01-06T14:52:09.616-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-01-06T14:52:09.616-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-01-06T14:52:09.616-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-01-06T14:52:09.616-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-01-06T14:52:09.618-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-01-06T14:52:09.821-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-01-06T14:52:09.822-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-01-06T14:52:09.823-03:00  INFO 3536 --- [msclientes] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-01-06T14:52:09.823-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1736185929823 with initial instances count: 4
+2025-01-06T14:52:09.826-03:00  INFO 3536 --- [msclientes] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MSCLIENTES with eureka with status UP
+2025-01-06T14:52:09.827-03:00  INFO 3536 --- [msclientes] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1736185929827, current=UP, previous=STARTING]
+2025-01-06T14:52:09.827-03:00  INFO 3536 --- [msclientes] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSCLIENTES/msclientes:0:fe7d49b5e3e91b227d02bbea56fd8105: registering service...
+2025-01-06T14:52:09.836-03:00  INFO 3536 --- [msclientes] [restartedMain] c.g.d.msclientes.MsclientesApplication   : Started MsclientesApplication in 2.024 seconds (process running for 3165.226)
+2025-01-06T14:52:09.838-03:00  INFO 3536 --- [msclientes] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-01-06T14:52:10.114-03:00  INFO 3536 --- [msclientes] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSCLIENTES/msclientes:0:fe7d49b5e3e91b227d02bbea56fd8105 - registration status: 204
+2025-01-06T14:54:56.934-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MSCLIENTES with eureka with status DOWN
+2025-01-06T14:54:56.935-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1736186096935, current=DOWN, previous=UP]
+2025-01-06T14:54:56.935-03:00  INFO 3536 --- [msclientes] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSCLIENTES/msclientes:0:fe7d49b5e3e91b227d02bbea56fd8105: registering service...
+2025-01-06T14:54:56.935-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-01-06T14:54:57.005-03:00  INFO 3536 --- [msclientes] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-01-06T14:54:57.008-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-01-06T14:54:57.010-03:00  WARN 3536 --- [msclientes] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-01-06T14:54:57.011-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2025-01-06T14:54:57.012-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2025-01-06T14:54:57.012-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-01-06T14:54:57.085-03:00  INFO 3536 --- [msclientes] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSCLIENTES/msclientes:0:fe7d49b5e3e91b227d02bbea56fd8105 - registration status: 204
+2025-01-06T14:54:57.085-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-01-06T14:54:57.218-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSCLIENTES/msclientes:0:fe7d49b5e3e91b227d02bbea56fd8105 - deregister  status: 200
+2025-01-06T14:54:57.218-03:00  INFO 3536 --- [msclientes] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
